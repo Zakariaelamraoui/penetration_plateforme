@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⬡ PenTest Automation Platform v1.0
 
 > Intelligent web-based penetration testing automation platform for controlled lab environments.
@@ -209,3 +210,6 @@ Unauthorized network scanning may violate laws including the Computer Fraud and 
 ---
 
 *PenTest Automation Platform v1.0 — Academic cybersecurity project*
+=======
+# penetration_plateforme
+>>>>>>> 31a5d54c9c075875f623dbe4631a66dc25445111
