@@ -3,11 +3,11 @@
 
 > Intelligent web-based penetration testing automation platform for controlled lab environments.
 
-**⚠️ WARNING: For authorized lab environments only. Unauthorized scanning is illegal.**
+** WARNING: For authorized lab environments only. Unauthorized scanning is illegal.**
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 pentest-platform/
@@ -60,7 +60,7 @@ pentest-platform/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Option 1: Docker Compose (Recommended)
 
@@ -111,7 +111,7 @@ npm run dev
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -132,7 +132,7 @@ Full interactive docs: `http://localhost:8000/api/docs`
 
 ---
 
-## 📊 Risk Scoring Formula
+##  Risk Scoring Formula
 
 Enhanced risk formula beyond standard CVSS:
 
@@ -151,7 +151,7 @@ Final score: 0–10
 
 ---
 
-## 🔧 Scan Types
+##  Scan Types
 
 | Type | Description | Duration |
 |------|-------------|----------|
@@ -162,7 +162,7 @@ Final score: 0–10
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ```
 scans          (id, name, target_network, scan_type, status, progress, topology_data, ...)
@@ -173,7 +173,7 @@ scans          (id, name, target_network, scan_type, status, progress, topology_
 
 ---
 
-## 📦 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -187,7 +187,7 @@ scans          (id, name, target_network, scan_type, status, progress, topology_
 
 ---
 
-## 🔮 Roadmap (v2.0)
+##  Roadmap (v2.0)
 
 - [ ] OpenVAS / Nikto integration
 - [ ] Real-time scan progress via WebSockets
@@ -201,7 +201,7 @@ scans          (id, name, target_network, scan_type, status, progress, topology_
 
 ---
 
-## ⚖️ Legal Disclaimer
+##  Legal Disclaimer
 
 This tool is designed **exclusively for authorized penetration testing in controlled lab environments**. 
 Users are solely responsible for ensuring they have explicit written authorization before scanning any network.
