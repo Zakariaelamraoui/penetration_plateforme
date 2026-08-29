@@ -18,6 +18,6 @@ COPY . .
 # Create reports directory
 RUN mkdir -p /app/reports
 
-EXPOSE 8000
+EXPOSE 8080
 
 CMD uvicorn app.main:app --host 0.0.0.0 --port $PORT
